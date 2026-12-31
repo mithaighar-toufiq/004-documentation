@@ -27,7 +27,7 @@ A searchable documentation site ("Web Basics") with sidebar navigation, rendered
 
 ```mermaid
 flowchart LR
-    A[User] --> B[4 Documentation (Beginner)]
+    A[User] --> B["4 Documentation (Beginner)"]
     B --> C[Core Features]
     C --> D[Result]
 ```
